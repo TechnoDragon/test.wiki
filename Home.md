@@ -14,4 +14,5 @@ Welcme
 
 Library | License | PDf version | Dem | Encrypted
 --------|---------|-------------|-----|----------
-JPedal  | LGPL    | ?           | ?   |  Yes
+JPedal  | LGPL    | 1.5         | ?   |  Yes
+ICEPDF  | 
